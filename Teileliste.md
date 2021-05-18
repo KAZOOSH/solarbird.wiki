@@ -19,9 +19,12 @@
 |Batteriehalter 1xAAA  | 1 | €0.71 | https://de.rs-online.com/web/p/products/1854724/|
 |Platine | 1 | €0.54 | |
 |Piezo LD-BZPN-2312 LOUDITY | 1 | €0.56 | https://www.tme.eu/de/details/ld-bzpn-2312/elektromagnetische-signalgeber-ohne-gen/loudity/|
-| |  |  | |
+|Material Gehäuse | 1 | ca. €2.00 | |
 | |  |  | |
 |Optional |  |  | |
 | |  |  | |
 | |  |  | |
 |Poti 5M lin. | 1 | €0.50 | https://de.rs-online.com/web/p/trimmer/1616963/
+
+
+**Gesamtpreis: ca. 8,00€ je Vogel**
