@@ -1,0 +1,1 @@
+**![](https://github.com/KAZOOSH/solaranimals/blob/main/circuit/Solaranimal210527_2049/SolaranimaCircuit.png)**
