@@ -7,21 +7,22 @@ __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ |
 |Q2|BS170 N-Ch Mosfet | 1 | €0.46 | https://de.rs-online.com???|
 |C1|220uF Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/7110808/|
 |C2|100nF Vielschicht Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/1816538/|
-|U1|120R Widerstand | 3 | €0.03 | https://de.rs-online.com/web/p/products/1997799/|
-|U1|220k Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997564/|
-|U1|330k Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997856/|
-|U1|510k Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997871/|
-|R1|1M Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997642/|
+|C3|100nF Vielschicht Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/1816538/|
+|R6, R7|120R Widerstand | 2 | €0.03 | https://de.rs-online.com/web/p/products/1997799/|
+|R5|120R Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997799/|
+|R4|220k Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997564/|
+|R3|510k Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997871/|
 |R2*|1M Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997642/|
+|R1|1M Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997642/|
 |LED1, LED2|Grüne LED superhell | 2 | €0.14 | https://de.rs-online.com/web/p/products/8154363/|
 |U2|ATtiny85V DIP8 | 1 | €1.16 | https://www.mouser.de/ProductDetail/556-ATTINY85V10PU|
 |U2*|Sockel DIP8 | 1 | €0.11 | https://de.rs-online.com/web/p/products/0402759/|
-|U1|Schalter  | 1 | €0.35 | https://de.rs-online.com/web/p/products/1546147/|
-|U1|Taster | 1 | €0.06 | https://de.rs-online.com/web/p/products/4791413/|
-|U1|Batteriehalter 1xAAA  | 1 | €0.71 | https://de.rs-online.com/web/p/products/1854724/|
-|U1|Platine | 1 | €0.54 | |
-|U1|Piezo LD-BZPN-2312 LOUDITY | 1 | €0.56 | https://www.tme.eu/de/details/ld-bzpn-2312/elektromagnetische-signalgeber-ohne-gen/loudity/|
-|U1|Material Gehäuse | 1 | ca. €2.00 | |
+|SW1|Schalter  | 1 | €0.35 | https://de.rs-online.com/web/p/products/1546147/|
+|SW2|Taster | 1 | €0.06 | https://de.rs-online.com/web/p/products/4791413/|
+|BT1*|Batteriehalter 1xAAA  | 1 | €0.71 | https://de.rs-online.com/web/p/products/1854724/|
+|*|Platine | 1 | €0.54 | |
+|LS1|Piezo LD-BZPN-2312 LOUDITY | 1 | €0.56 | https://www.tme.eu/de/details/ld-bzpn-2312/elektromagnetische-signalgeber-ohne-gen/loudity/|
+|*|Material Gehäuse | 1 | ca. €2.00 | |
 
 
 
