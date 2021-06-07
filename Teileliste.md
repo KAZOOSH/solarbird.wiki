@@ -1,20 +1,21 @@
 __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ |
 |--- |--- |---  |---  |--- |
 |SC1, BT1|"Solarlicht (Treppenlicht) inkl. Solarzelle 2,4V 50mA und NiMH-Akku 1,25V/600mAh" | 1 | €0.65 | https://www.ebay.de/itm/8x-LED-Solarleuchten-Wandlampen-Zaunleuchte-Gartenleuchte-Ausen-Treppen-Lampe/284011138802?hash=item4220620ef2:g:mT4AAOSwQpZgTwiN|
-|U1|QX5252F Solar IC  | 1 | €0.00 | https://www.google.com|
+|U1|QX5252F Solar IC  | 1 | €0.00 | https://www.google.com???|
 |D1, D2|BAT48 Schottky Diode 40V 350mA | 2 | €0.12 | https://www.mouser.de/ProductDetail/511-BAT48|
-|U1|2N7000TA N-Ch Mosfet 200mA | 1 | €0.15 | https://de.rs-online.com/web/p/products/7390224/|
-|U1|ZVN4206AVSTZ N-Ch Mosfet 600mA,5Ohm@Vgs5V | 1 | 1 | €0.46 | https://de.rs-online.com/web/p/products/8231827/|
-|U1|220uF Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/7110808/|
-|U1|100nF Vielschicht Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/1816538/|
+|Q1|2N7000TA N-Ch Mosfet 200mA | 1 | €0.15 | https://de.rs-online.com/web/p/products/7390224/|
+|Q2|BS170 N-Ch Mosfet | 1 | €0.46 | https://de.rs-online.com???|
+|C1|220uF Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/7110808/|
+|C2|100nF Vielschicht Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/1816538/|
 |U1|120R Widerstand | 3 | €0.03 | https://de.rs-online.com/web/p/products/1997799/|
-|U1|220k  | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997564/|
-|U1|330k | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997856/|
-|U1|510k | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997871/|
-|U1|1M | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997642/|
-|U1|Grüne LED superhell | 2 | €0.14 | https://de.rs-online.com/web/p/products/8154363/|
-|U1|ATtiny85V DIP8 | 1 | €1.16 | https://www.mouser.de/ProductDetail/556-ATTINY85V10PU|
-|U1|Sockel DIP8 | 1 | €0.11 | https://de.rs-online.com/web/p/products/0402759/|
+|U1|220k Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997564/|
+|U1|330k Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997856/|
+|U1|510k Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997871/|
+|R1|1M Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997642/|
+|R2*|1M Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997642/|
+|LED1, LED2|Grüne LED superhell | 2 | €0.14 | https://de.rs-online.com/web/p/products/8154363/|
+|U2|ATtiny85V DIP8 | 1 | €1.16 | https://www.mouser.de/ProductDetail/556-ATTINY85V10PU|
+|U2*|Sockel DIP8 | 1 | €0.11 | https://de.rs-online.com/web/p/products/0402759/|
 |U1|Schalter  | 1 | €0.35 | https://de.rs-online.com/web/p/products/1546147/|
 |U1|Taster | 1 | €0.06 | https://de.rs-online.com/web/p/products/4791413/|
 |U1|Batteriehalter 1xAAA  | 1 | €0.71 | https://de.rs-online.com/web/p/products/1854724/|
