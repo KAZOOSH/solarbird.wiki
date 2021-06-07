@@ -1,28 +1,27 @@
 __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ |
 |--- |--- |---  |---  |--- |
-|SC1, BT1|"Solarlicht (Treppenlicht) inkl. Solarzelle 2,4V 50mA und NiMH-Akku 1,25V/600mAh" | 1 | €0.65 | https://www.ebay.de/itm/8x-LED-Solarleuchten-Wandlampen-Zaunleuchte-Gartenleuchte-Ausen-Treppen-Lampe/284011138802?hash=item4220620ef2:g:mT4AAOSwQpZgTwiN|
-|U1|QX5252F Solar IC falls nicht  Bestandteil des Solarlichtes | 1 | €0.00 | https://www.google.com???|
-|D1, D2|BAT48 Schottky Diode 40V 350mA | 2 | €0.12 | https://www.mouser.de/ProductDetail/511-BAT48|
-|Q1|2N7000TA N-Ch Mosfet 200mA | 1 | €0.15 | https://de.rs-online.com/web/p/products/7390224/|
-|Q2|BS170 N-Ch Mosfet | 1 | €0.46 | https://de.rs-online.com???|
-|C1|220uF Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/7110808/|
-|C2|100nF Vielschicht Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/1816538/|
-|C3|100nF Vielschicht Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/1816538/|
-|R6, R7|120R Widerstand | 2 | €0.03 | https://de.rs-online.com/web/p/products/1997799/|
-|R5|120R Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997799/|
-|R4|220k Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997564/|
-|R3|510k Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997871/|
-|R2*|1M Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997642/|
-|R1|1M Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997642/|
+|SC1, BT1  |"Solarlicht (Treppenlicht) inkl. Solarzelle 2,4V 50mA und NiMH-Akku 1,25V/600mAh" | 1 | €0.65 | https://www.ebay.de/itm/8x-LED-Solarleuchten-Wandlampen-Zaunleuchte-Gartenleuchte-Ausen-Treppen-Lampe/284011138802?hash=item4220620ef2:g:mT4AAOSwQpZgTwiN|
+|BT1*      |Batteriehalter 1xAAA  | 1 | €0.71 | https://de.rs-online.com/web/p/products/1854724/|
+|U1        |QX5252F Solar IC eventuell bereits Bestandteil des Solarlichtes | 1 | €0.00 | https://www.google.com|
+|D1, D2    |BAT48 Schottky Diode 40V 350mA | 2 | €0.12 | https://www.mouser.de/ProductDetail/511-BAT48|
+|Q1        |2N7000TA N-Ch Mosfet 200mA | 1 | €0.15 | https://de.rs-online.com/web/p/products/7390224/|
+|Q2        |BS170 N-Ch Mosfet | 1 | €0.46 | https://de.rs-online.com???|
+|C1        |220uF Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/7110808/|
+|C2        |100nF Vielschicht Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/1816538/|
+|C3        |1000pF Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/????/|
+|R6, R7    |120R Widerstand | 2 | €0.03 | https://de.rs-online.com/web/p/products/1997799/|
+|R5        |330R Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997821/|
+|R4        |220k Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997564/|
+|R3        |510k Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997871/|
+|R1, R2*   |1M Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997642/|
 |LED1, LED2|Grüne LED superhell | 2 | €0.14 | https://de.rs-online.com/web/p/products/8154363/|
-|U2|ATtiny85V DIP8 | 1 | €1.16 | https://www.mouser.de/ProductDetail/556-ATTINY85V10PU|
-|U2*|Sockel DIP8 | 1 | €0.11 | https://de.rs-online.com/web/p/products/0402759/|
-|SW1|Schalter  | 1 | €0.35 | https://de.rs-online.com/web/p/products/1546147/|
-|SW2|Taster | 1 | €0.06 | https://de.rs-online.com/web/p/products/4791413/|
-|BT1*|Batteriehalter 1xAAA  | 1 | €0.71 | https://de.rs-online.com/web/p/products/1854724/|
-|*|Platine | 1 | €0.54 | |
-|LS1|Piezo LD-BZPN-2312 LOUDITY | 1 | €0.56 | https://www.tme.eu/de/details/ld-bzpn-2312/elektromagnetische-signalgeber-ohne-gen/loudity/|
-|*|Material Gehäuse | 1 | ca. €2.00 | |
+|U2        |ATtiny85V DIP8 | 1 | €1.16 | https://www.mouser.de/ProductDetail/556-ATTINY85V10PU|
+|U2*       |Sockel DIP8 | 1 | €0.11 | https://de.rs-online.com/web/p/products/0402759/|
+|SW1       |Schalter  | 1 | €0.35 | https://de.rs-online.com/web/p/products/1546147/|
+|SW2       |Taster | 1 | €0.06 | https://de.rs-online.com/web/p/products/4791413/|
+|LS1       |Piezo LD-BZPN-2312 LOUDITY | 1 | €0.56 | https://www.tme.eu/de/details/ld-bzpn-2312/elektromagnetische-signalgeber-ohne-gen/loudity/|
+|*         |Material Gehäuse | 1 | ca. €2.00 | |
+|*         |Platine | 1 | €0.54 | |
 
 
 
