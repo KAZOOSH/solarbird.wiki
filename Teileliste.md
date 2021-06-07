@@ -1,6 +1,6 @@
 __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ |
 |--- |--- |---  |---  |--- |
-|"Solarlicht (Treppenlicht) (YX8051 |  47u |  Batterie 1 | 25V |  Solarzelle)" | 1 | €0.65 | https://www.ebay.de/itm/8x-LED-Solarleuchten-Wandlampen-Zaunleuchte-Gartenleuchte-Ausen-Treppen-Lampe/284011138802?hash=item4220620ef2:g:mT4AAOSwQpZgTwiN|
+|U1|"Solarlicht (Treppenlicht) |  47u |  Batterie 1 | 25V |  Solarzelle)" | 1 | €0.65 | https://www.ebay.de/itm/8x-LED-Solarleuchten-Wandlampen-Zaunleuchte-Gartenleuchte-Ausen-Treppen-Lampe/284011138802?hash=item4220620ef2:g:mT4AAOSwQpZgTwiN|
 |BAT48 Schottky Diode 40V 350mA | 1 | €0.12 | https://www.mouser.de/ProductDetail/511-BAT48|
 |2N7000TA N-Ch Mosfet 200mA | 1 | €0.15 | https://de.rs-online.com/web/p/products/7390224/|
 |ZVN4206AVSTZ N-Ch Mosfet 600mA,5Ohm@Vgs5V | 1 | 1 | €0.46 | https://de.rs-online.com/web/p/products/8231827/|
