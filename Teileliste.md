@@ -2,7 +2,7 @@ __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ |
 |--- |--- |---  |---  |--- |
 |SC1, BT1  |"Solarlicht (Treppenlicht) inkl. Solarzelle 2,4V 50mA und NiMH-Akku 1,25V/600mAh" | 1 | €0.65 | https://www.ebay.de/itm/8x-LED-Solarleuchten-Wandlampen-Zaunleuchte-Gartenleuchte-Ausen-Treppen-Lampe/284011138802?hash=item4220620ef2:g:mT4AAOSwQpZgTwiN|
 |BT1*      |Batteriehalter 1xAAA  | 1 | €0.71 | https://de.rs-online.com/web/p/products/1854724/|
-|U1        |QX5252F Solar IC eventuell bereits Bestandteil des Solarlichtes | 1 | €0.00 | https://www.google.com|
+|U1        |QX5252F Solar IC eventuell bereits Bestandteil des Solarlichtes | 1 | (€0.48) | https://www.google.com|
 |D1, D2    |BAT48 Schottky Diode 40V 350mA | 2 | €0.12 | https://www.mouser.de/ProductDetail/511-BAT48|
 |Q1        |2N7000TA N-Ch Mosfet 200mA | 1 | €0.15 | https://de.rs-online.com/web/p/products/7390224/|
 |Q2        |BS170 N-Ch Mosfet 500mA | 1 | €0.12 | https://de.rs-online.com/web/p/products/6714736P/|
