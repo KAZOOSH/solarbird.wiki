@@ -21,7 +21,7 @@ __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ |
 |SW2       |Taster | 1 | €0.06 | https://de.rs-online.com/web/p/products/4791413/|
 |LS1       |Piezo LD-BZPN-2312 LOUDITY | 1 | €0.56 | https://www.tme.eu/de/details/ld-bzpn-2312/elektromagnetische-signalgeber-ohne-gen/loudity/|
 |*         |Material Gehäuse | 1 | ca. €2.00 | |
-|*         |Platine | 1 | ca. €1.00 | |
+|*         |Platine | 1 | ca. €1.00...7.00€ |https://oshpark.com/shared_projects/dZQYNsCt |
 
 
 
