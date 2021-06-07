@@ -5,10 +5,10 @@ __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ |
 |U1        |QX5252F Solar IC eventuell bereits Bestandteil des Solarlichtes | 1 | €0.00 | https://www.google.com|
 |D1, D2    |BAT48 Schottky Diode 40V 350mA | 2 | €0.12 | https://www.mouser.de/ProductDetail/511-BAT48|
 |Q1        |2N7000TA N-Ch Mosfet 200mA | 1 | €0.15 | https://de.rs-online.com/web/p/products/7390224/|
-|Q2        |BS170 N-Ch Mosfet | 1 | €0.46 | https://de.rs-online.com???|
+|Q2        |BS170 N-Ch Mosfet 500mA | 1 | €0.12 | https://de.rs-online.com/web/p/products/6714736P/|
 |C1        |220uF Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/7110808/|
 |C2        |100nF Vielschicht Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/1816538/|
-|C3        |1000pF Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/????/|
+|C3        |1000pF Keramik Kondensator | 1 | €0.15 | https://www.conrad.de/de/p/tru-components-keramik-scheibenkondensator-radial-bedrahtet-1000-pf-100-v-dc-10-x-h-4-mm-x-5-mm-1-st-1556954.html|
 |R6, R7    |120R Widerstand | 2 | €0.03 | https://de.rs-online.com/web/p/products/1997799/|
 |R5        |330R Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997821/|
 |R4        |220k Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997564/|
@@ -21,7 +21,7 @@ __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ |
 |SW2       |Taster | 1 | €0.06 | https://de.rs-online.com/web/p/products/4791413/|
 |LS1       |Piezo LD-BZPN-2312 LOUDITY | 1 | €0.56 | https://www.tme.eu/de/details/ld-bzpn-2312/elektromagnetische-signalgeber-ohne-gen/loudity/|
 |*         |Material Gehäuse | 1 | ca. €2.00 | |
-|*         |Platine | 1 | €0.54 | |
+|*         |Platine | 1 | ca. €1.00 | |
 
 
 
