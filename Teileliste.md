@@ -1,7 +1,8 @@
 __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ |
 |--- |--- |---  |---  |--- |
-|U1|"Solarlicht (Treppenlicht) |  47u |  Batterie 1 | 25V |  Solarzelle)" | 1 | €0.65 | https://www.ebay.de/itm/8x-LED-Solarleuchten-Wandlampen-Zaunleuchte-Gartenleuchte-Ausen-Treppen-Lampe/284011138802?hash=item4220620ef2:g:mT4AAOSwQpZgTwiN|
-|U1|BAT48 Schottky Diode 40V 350mA | 1 | €0.12 | https://www.mouser.de/ProductDetail/511-BAT48|
+|SC1, BT1|"Solarlicht (Treppenlicht) inkl. Solarzelle 2,4V 50mA und NiMH-Akku 1,25V/600mAh" | 1 | €0.65 | https://www.ebay.de/itm/8x-LED-Solarleuchten-Wandlampen-Zaunleuchte-Gartenleuchte-Ausen-Treppen-Lampe/284011138802?hash=item4220620ef2:g:mT4AAOSwQpZgTwiN|
+|U1|QX5252F Solar IC  | 1 | €0.00 | https://www.google.com|
+|D1, D2|BAT48 Schottky Diode 40V 350mA | 2 | €0.12 | https://www.mouser.de/ProductDetail/511-BAT48|
 |U1|2N7000TA N-Ch Mosfet 200mA | 1 | €0.15 | https://de.rs-online.com/web/p/products/7390224/|
 |U1|ZVN4206AVSTZ N-Ch Mosfet 600mA,5Ohm@Vgs5V | 1 | 1 | €0.46 | https://de.rs-online.com/web/p/products/8231827/|
 |U1|220uF Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/7110808/|
