@@ -23,6 +23,9 @@ __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ |
 |SW2       |Taster | 1 | €0.06 | https://de.rs-online.com/web/p/products/4791413/|
 |LS1       |Piezo LD-BZPN-2312 LOUDITY | 1 | €0.56 | https://www.tme.eu/de/details/ld-bzpn-2312/elektromagnetische-signalgeber-ohne-gen/loudity/|
 |*         |Material Gehäuse | 1 | ca. €2.00 | |
+|*         |Schrumpfschlauch 1,5mm auf 0,5mm 5cm Länge| 1 | | |
+|*         |Schrumpfschlauch 3mm auf 1mm 3cm Länge| 1 | | |
+|*         |UNITRONIK Schaltlitze LIYY 2x0,14mm² 30cm Länge| 1 | | |
 |*         |Platine | 1 | ca. €1.00...4.00€ |https://oshpark.com/shared_projects/dZQYNsCt |
 
 
