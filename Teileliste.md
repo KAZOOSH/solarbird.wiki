@@ -1,5 +1,6 @@
 __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ |
 |--- |--- |---  |---  |--- |
+|L1        | ||||https://www.tme.eu/de/details/b64290l0038x087/ringferritkerne/epcos/|
 |SC1, BT1  |"Solarlicht (Treppenlicht) inkl. Solarzelle 2,4V 50mA und NiMH-Akku 1,25V/600mAh" | 1 | €0.65 | https://www.ebay.de/itm/8x-LED-Solarleuchten-Wandlampen-Zaunleuchte-Gartenleuchte-Ausen-Treppen-Lampe/284011138802?hash=item4220620ef2:g:mT4AAOSwQpZgTwiN|
 |BT1*      |Batteriehalter 1xAAA  | 1 | €0.71 | https://de.rs-online.com/web/p/products/1854724/|
 |U1        |QX5252F Solar IC eventuell bereits Bestandteil des Solarlichtes | 1 | (€0.28) | https://www.just-honest.com/default.aspx?src=qx5252&lg=DE|
