@@ -8,7 +8,7 @@ __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ | __Kennzeic
 |D1, D2    |BAT48 Schottky Diode 40V 350mA | 2 | €0.12 | https://www.mouser.de/ProductDetail/511-BAT48| blau, Strich an Kathode |
 |Q1        |2N7000TA N-Ch Mosfet 200mA | 1 | €0.15 | https://de.rs-online.com/web/p/products/7390224/||
 |Q2        |BS170 N-Ch Mosfet 500mA | 1 | €0.12 | https://de.rs-online.com/web/p/products/6714736P/||
-|C1        |220uF Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/7110808/|220uF10V|
+|C1        |220uF Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/7110808/|220uF10V langes pin ist + |
 |C2        |100nF Vielschicht Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/1816538/|"104"|
 |C3        |1000pF Keramik Kondensator | 1 | €0.15 | https://www.conrad.de/de/p/tru-components-keramik-scheibenkondensator-radial-bedrahtet-1000-pf-100-v-dc-10-x-h-4-mm-x-5-mm-1-st-1556954.html|"102"|
 |R6, R7    |120R Widerstand | 2 | €0.03 | https://de.rs-online.com/web/p/products/1997799/|2Stück, kleine Bauform|
@@ -22,7 +22,7 @@ __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ | __Kennzeic
 |SW1       |Schalter  | 1 | €0.35 | https://de.rs-online.com/web/p/products/1546147/||
 |SW2       |Taster | 1 | €0.06 | https://de.rs-online.com/web/p/products/4791413/||
 |LS1       |Piezo LD-BZPN-2312 LOUDITY | 1 | €0.56 | https://www.tme.eu/de/details/ld-bzpn-2312/elektromagnetische-signalgeber-ohne-gen/loudity/||
-|*         |Material Gehäuse | 1 | ca. €2.00 | ||
+|*         |Material Gehäuse | 1 | ca. €2.00 | https://materialvermittlung.org ||
 |*         |Schrumpfschlauch 1,5mm auf 0,5mm 10cm Länge| 1 |€0.15 |Conrad ||
 |*         |UNITRONIK Schaltlitze LIYY 2x0,14mm² 40cm Länge| 1 | €0.08 | ||
 |*         |Platine | 1 | ca. €1.00...4.00€ |https://oshpark.com/shared_projects/dZQYNsCt ||
