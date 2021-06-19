@@ -26,8 +26,3 @@ __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ | __Kennzeic
 |*         |Schrumpfschlauch 1,5mm auf 0,5mm 10cm Länge| 1 |€0.15 |https://www.conrad.de/de/p/hellermanntyton-333-20150-schrumpfschlauch-ohne-kleber-schwarz-1-50-mm-schrumpfrate-3-1-meterware-1995464.html ||
 |*         |UNITRONIK Schaltlitze LIYY 2x0,14mm² 40cm Länge| 1 | €0.08 |https://www.ebay.de/itm/122863107546?hash=item1c9b363dda:g:PicAAOSwc7haNAqa ||
 |*         |Platine | 1 | ca. €1.00...4.00€ |https://oshpark.com/shared_projects/dZQYNsCt ||
-
-
-
-
-**Gesamtpreis: ca. 8,00€ je Vogel**
