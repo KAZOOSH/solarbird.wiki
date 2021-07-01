@@ -12,7 +12,7 @@ __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ | __Kennzeic
 |C2        |100nF Vielschicht Keramik Kondensator | 1 | €0.05 | https://de.rs-online.com/web/p/products/1816538/|"104"|
 |C3        |1000pF Keramik Kondensator | 1 | €0.15 | https://www.conrad.de/de/p/tru-components-keramik-scheibenkondensator-radial-bedrahtet-1000-pf-100-v-dc-10-x-h-4-mm-x-5-mm-1-st-1556954.html|"102"|
 |R6, R7    |120R Widerstand | 2 | €0.03 | https://de.rs-online.com/web/p/products/1997799/|2Stück, kleine Bauform|
-|R8        |33k Widerstand | 1 | €0.02 | https://de.rs-online.com/web/p/products/1997577P/|2x oranger, 1x roter Ring|
+|R8        |33k Widerstand | 1 | €0.02 | https://de.rs-online.com/web/p/products/1997577P/|3x oranger Ring|
 |R5        |330R Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997821/|2x oranger Ring|
 |R4        |220k Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997564/|2x roter Ring|
 |R3        |510k Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997871/| blau, braun, schwarz, orange, braun |
