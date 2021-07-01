@@ -15,7 +15,7 @@ __Alias__|__Bezeichnung__ | __Anzahl__ | __Einzelpreis__ | __Link__ | __Kennzeic
 |R8        |33k Widerstand | 1 | €0.02 | https://de.rs-online.com/web/p/products/1997577P/|orange, orange, schwarz, rot, braun|
 |R5        |330R Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997821/|2x oranger Ring|
 |R4        |220k Widerstand | 1 | €0.03 | https://de.rs-online.com/web/p/products/1997564/|2x roter Ring|
-|R3        |510k Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997871/| blau, braun, schwarz, orange, braun |
+|R3        |510k Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997871/| grün, braun, schwarz, orange, braun |
 |R1, R2*   |1M Widerstand| 1 | €0.03 | https://de.rs-online.com/web/p/products/1997642/|2Stück, 1x gelber Ring|
 |LED1, LED2|Grüne LED superhell | 2 | €0.14 | https://de.rs-online.com/web/p/products/8154363/|Hinweis: langes Pin ist Anode|
 |U2        |ATtiny85V DIP8 | 1 | €1.16 | https://www.mouser.de/ProductDetail/556-ATTINY85V10PU|"TINY85V"|
